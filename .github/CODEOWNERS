@@ -10,5 +10,8 @@
 # Project architecture and documentation
 /docs/          @Aaronica123 @okutoyi254
 
+#Shared contracts
 /contracts/     @Aaronica123 @okutoyi254
 
+# Integration tests
+/tests/integration/ @okutoyi254 @Aaronica123
