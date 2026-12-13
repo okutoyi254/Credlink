@@ -2,7 +2,6 @@
 
 BIT 420: Credlink PostgreSQL Database Architecture
 
-The entity relationship diagram is in `diagram.svg`. This document describes the same schema in text. Where the earlier PDF and the diagram differ in columns, this document follows the diagram.
 
 ---
 
